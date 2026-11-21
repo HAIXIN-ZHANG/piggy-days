@@ -1,6 +1,9 @@
 # Piggy Farm Game Design
 
-## Current Role
+This document preserves the original design for Farm inside Piggy Days.
+The future game is a separate project. See the [standalone game direction](PRODUCT_DIRECTION.md#standalone-farm-game).
+
+## Original Role
 
 Piggy Farm is the emotional reward layer for Piggy Days. It should make completed real-life actions feel visible, cute, and memorable.
 

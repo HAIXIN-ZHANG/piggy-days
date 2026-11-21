@@ -2,7 +2,8 @@
 
 ## Rule
 
-Read the product docs before changing code.
+Read [Product Direction](PRODUCT_DIRECTION.md) before changing code. The original product brief and
+MVP plan provide context for the preserved prototype.
 
 Important docs:
 
@@ -14,13 +15,10 @@ Important docs:
 - `docs/DATA_MODEL.md`
 - `docs/API_CONTRACT.md`
 
-## Current Product Priority
+## Resuming Work
 
-```txt
-App shell and routes -> Todo/checklist -> Piggy Coins/Fund -> Explore checklists -> Kitchen checklists -> Weekly review/memory wall -> Shopping -> Farm details
-```
-
-Do not let old farm-game or shopping-comparison ideas pull work ahead of the todo/checklist reward loop.
+The original release order is paused. Scope work to either the household tool or the standalone farm
+game and follow the relevant restart criteria in [Product Direction](PRODUCT_DIRECTION.md).
 
 ## Iteration Rules
 
@@ -78,7 +76,8 @@ If the user is still thinking through details, stay in analysis/planning mode an
 
 ## Route Rules
 
-Use one `apps/web` PWA with routes. Do not split into multiple frontend apps.
+The preserved prototype keeps its existing `apps/web` routes. Any extraction should follow the
+scope of the selected project.
 
 Initial routes:
 
@@ -168,8 +167,8 @@ Owns when assigned:
 Focus:
 
 - Deterministic dinner recommendation.
-- Cooking checklist conversion.
-- Low-friction household inventory.
+- Suggestions based on the household's usual meals and confirmed ingredients.
+- An explicit handoff of confirmed shopping items.
 
 ### Explore Agent
 
@@ -192,13 +191,11 @@ Owns later:
 - `apps/scraper/**`.
 - `packages/core/src/pricing/**`.
 
-Do not start scraper work until manual shopping exists and the task/fund loop is useful.
+The scraper is part of the paused roadmap.
 
-## First Implementation Plan
+## Original Implementation Plan
 
-Do not start with many agents.
-
-Start with:
+The original roadmap used this order:
 
 1. Frontend/app shell work:
    - routes
@@ -216,8 +213,6 @@ Start with:
    - fund summary
    - leaderboard
 
-Add Explore, Kitchen persistence, Review, Shopping, Scraper, AI, and richer Farm after this.
-
 ## Verification
 
 Use the broad check before finishing meaningful repo changes:
@@ -232,7 +227,9 @@ For targeted work, at least run the relevant command:
 - API/core/database: `pnpm typecheck` and `pnpm test`
 - Prisma changes: `pnpm db:generate`
 
-## Agent Prompt Examples
+## Historical Agent Prompt Examples
+
+These examples describe assignments from the original roadmap.
 
 ### Frontend Agent
 

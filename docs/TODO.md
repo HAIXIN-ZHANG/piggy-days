@@ -1,8 +1,17 @@
 # Piggy Days TODO Roadmap
 
-Status date: 2026-06-21
+Status date: 2026-11-21
 
-This is the active roadmap. It intentionally keeps the next work small and ordered.
+The original roadmap is paused. The release checkboxes below preserve the 2026-06-21
+implementation snapshot. See [Product Direction](PRODUCT_DIRECTION.md) for what to do when
+work resumes.
+
+## When Work Resumes
+
+- [ ] Try a real dinner and shopping cycle with the household's existing list before choosing a household-tool slice.
+- [ ] Revisit Farm independently and choose one short playtest before expanding the game.
+
+## Original Roadmap
 
 ## Iteration Rule
 
@@ -41,7 +50,7 @@ planned -> route-only -> prototype -> beta -> active
 
 Only `active` features should appear in primary navigation. `prototype` and `beta` features should be reachable through cards, settings, experiment links, or direct routes.
 
-## Product Priority
+## Original Product Priority
 
 ```txt
 App shell and routes -> Todo/checklist -> Piggy Coins/Fund -> Explore checklists -> Kitchen checklists -> Weekly review/memory wall -> Shopping -> Farm details
@@ -398,13 +407,3 @@ pnpm --filter @piggy-days/api build
 pnpm --filter @piggy-days/scraper build
 pnpm check
 ```
-
-## Current Recommended Next Step
-
-Do these next:
-
-1. Commit the current simple-task core loop baseline.
-2. Add persistent `ChecklistItem` for task detail.
-3. Let checklist item completion create immutable `CoinEvent` rows.
-4. Add focused API tests for create task, complete task, fund summary, and leaderboard.
-5. Keep Explore, Shopping, AI, Kitchen persistence, and rich Farm gameplay out of the next slice.

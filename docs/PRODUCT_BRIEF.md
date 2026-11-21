@@ -1,5 +1,8 @@
 # Piggy Days Product Brief
 
+This brief records the original all-in-one concept. See [Product Direction](PRODUCT_DIRECTION.md)
+for the current scope and decisions.
+
 ## Product
 
 Piggy Days is a private bilingual PWA for two people. It helps us record daily tasks, turn outings and cooking into editable checklists, complete real-life actions, earn Piggy Coins, grow a shared Piggy Fund, and preserve weekly memories.
@@ -10,7 +13,7 @@ The first version is only for me and my wife.
 
 > A private todo and checklist game for our real life: daily tasks, couple outings, cooking plans, Piggy Coins, Piggy Fund, and memories.
 
-## Current Priority
+## Original Priority
 
 ```txt
 App shell and routes -> Todo/checklist -> Piggy Coins/Fund -> Explore checklists -> Kitchen checklists -> Weekly review/memory wall -> Shopping -> Farm details

@@ -1,5 +1,8 @@
 # Core Loop Review And Closure (2026-06-20)
 
+This review records the prototype's task and reward work. See [Product Direction](PRODUCT_DIRECTION.md)
+for future priorities.
+
 ## Status Update (2026-06-21)
 
 The recommended next slice from this review has been implemented for simple tasks.

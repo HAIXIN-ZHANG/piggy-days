@@ -1,5 +1,8 @@
 # MVP Plan
 
+This is the original all-in-one MVP plan. Its build order is paused.
+See [Product Direction](PRODUCT_DIRECTION.md) for the independent household and farm projects.
+
 ## Goal
 
 Build the smallest useful version of Piggy Days that we can actually use at home:

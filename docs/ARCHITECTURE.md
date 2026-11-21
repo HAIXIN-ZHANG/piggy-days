@@ -1,5 +1,8 @@
 # Piggy Days Architecture
 
+This document describes the preserved monorepo and its original architecture plan.
+See [Product Direction](PRODUCT_DIRECTION.md) before choosing the architecture of a future project.
+
 ## Goal
 
 Piggy Days is a private bilingual PWA for two people. The architecture should support a daily todo/checklist loop first, then Piggy Coins/Fund, reviews, memory wall, and a lightweight farm reward surface.
