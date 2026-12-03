@@ -1,8 +1,16 @@
 # Piggy Days Product Direction
 
-Decision date: 2026-11-21
+Decision date: 2026-12-03
 
-## Status
+## Farm playtest
+
+Both projects are on hold. If the game is revisited, start with the current farm and one plot. Plant a seed, grow it, harvest it and use the harvest to start another cycle. Try a second cycle, then reload and check whether progress survives. Record missing steps before writing code.
+
+**Decision point:** if a player wants another round without prompting, try one small Three.js scene and compare it with the existing interaction. Otherwise preserve the prototype and stop. Keep the household planner separate. No engine migration, multiplayer or new backend is scheduled.
+
+## Earlier direction · 2026-11-21
+
+### Prototype status
 
 Piggy Days is a preserved prototype. The original all-in-one roadmap is paused.
 Future work can resume independently as a household tool or a small farm game.
@@ -57,7 +65,7 @@ The game has its own progress and playtest. A new player should be able to finis
 without instructions and see how the yard changed by day three. Household tasks, coins, shopping,
 and dinner plans stay outside the game.
 
-## Returning To The Repository
+## Previous return plan (superseded)
 
 Choose one project and one real scenario before resuming. Start with the household experiment above
 for a practical tool or the short playtest for a creative project. The existing Tasks, Fund, and
