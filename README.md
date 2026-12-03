@@ -4,12 +4,9 @@ Piggy Days is a preserved prototype of a private bilingual PWA for two people. I
 
 ## Project Status
 
-The original all-in-one roadmap is paused. The code here remains a runnable prototype. The plan for future work has two independent parts.
+**On hold · 2026-12-03.** Keep the existing PWA runnable. The household tool remains parked. A standalone farm game is an optional experiment, with Three.js as a possible rendering choice.
 
-- **Household tool:** decide what to cook and keep a shared shopping list. Start with a real household shopping cycle using the existing tools.
-- **Standalone farm game:** revisit the farm as a small playable project with its own progression and saves.
-
-The latest product decision was recorded on 2026-11-21. Read [Product Direction](docs/PRODUCT_DIRECTION.md) before resuming either project.
+[Resume with the farm playtest](docs/PRODUCT_DIRECTION.md#farm-playtest). Test whether a short planting and harvest loop is worth replaying before committing to a 3D rebuild.
 
 ## Current App Routes
 
