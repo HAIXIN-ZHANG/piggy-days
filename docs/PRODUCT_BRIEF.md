@@ -7,7 +7,7 @@ for the current scope and decisions.
 
 Piggy Days is a private bilingual PWA for two people. It helps us record daily tasks, turn outings and cooking into editable checklists, complete real-life actions, earn Piggy Coins, grow a shared Piggy Fund, and preserve weekly memories.
 
-The first version is only for me and my wife.
+The first version is for one household of two people.
 
 ## Positioning
 
@@ -101,7 +101,7 @@ V1 does not need registration or login.
 V1 has two built-in household users:
 
 - Me.
-- Wife, displayed as Piggy in the English UI and as the localized "little pig" nickname in the Chinese UI.
+- Partner, displayed as Piggy in the English UI and as the localized "little pig" nickname in the Chinese UI.
 
 The app should track:
 
@@ -140,7 +140,7 @@ Simple task fields:
 - Planned date.
 - Status: todo, in progress, completed.
 - Created by.
-- Assigned to: me, wife, or both.
+- Assigned to: me, partner, or both.
 - Completed by.
 - Piggy Coin reward amount.
 

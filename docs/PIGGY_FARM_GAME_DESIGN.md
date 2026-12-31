@@ -320,7 +320,7 @@ Possible tech:
 Possible features:
 
 - Top-down map.
-- Me and wife avatars.
+- Two user avatars.
 - Mobile tap or joystick movement.
 - Interaction prompts.
 - Task board, memory wall, kitchen corner, fund jar.

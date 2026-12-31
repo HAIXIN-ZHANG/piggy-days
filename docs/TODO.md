@@ -39,7 +39,7 @@ Each slice should include:
 - one main user behavior
 - one route or workflow focus
 - explicit out-of-scope items
-- a short wife-test script
+- a short partner-test script
 - a clear pass/fail signal from real use
 
 Track feature maturity:
@@ -189,7 +189,7 @@ Do not merge these into one large UX change if we need real feedback in between.
 - [x] `pnpm --filter @piggy-days/web build`.
 - [x] Desktop visual check.
 - [x] Mobile visual check.
-- [ ] Wife can find Tasks, Kitchen, Farm, and Settings without explanation.
+- [ ] The partner can find Tasks, Kitchen, Farm, and Settings without explanation.
 
 ## Release 1B: Todo and Coin Data Model
 
@@ -198,7 +198,7 @@ Goal: add the schema needed for tasks, checklists, coins, fund, and leaderboard.
 - [x] Add `HouseholdUser`.
 - [x] Seed two users:
   - me
-  - wife
+  - partner
 - [x] Extend `Task`:
   - [x] type
   - [x] assignedTo
