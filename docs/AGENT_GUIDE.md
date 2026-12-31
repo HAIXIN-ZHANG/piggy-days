@@ -25,7 +25,7 @@ game and follow the relevant restart criteria in [Product Direction](PRODUCT_DIR
 - Keep user-facing changes small.
 - Prefer one route, one workflow, or one main behavior per slice.
 - Use `docs/UX_TESTING_GUIDE.md` before shaping visible UI.
-- Include a short wife-test script in the final summary for user-facing work.
+- Include a short partner-test script in the final summary for user-facing work.
 - Do not bundle app shell, schema changes, API persistence, and visual polish into one oversized change unless explicitly requested.
 - If a feature needs real UX feedback, stop after the testable slice and summarize what to test next.
 
@@ -54,7 +54,7 @@ Use this structure:
 6. Details To Confirm Together
    - List UX/product questions the user may want to change before coding.
 7. How To Test Afterward
-   - Include a short wife-test scenario and pass/fail signals.
+   - Include a short partner-test scenario and pass/fail signals.
 8. User Options
    - Offer clear next actions, usually:
      - continue discussing details

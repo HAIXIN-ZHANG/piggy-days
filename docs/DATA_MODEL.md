@@ -72,7 +72,7 @@ Important fields:
 - `plannedDate`
 - `status`: todo, in progress, completed.
 - `createdByUserId`
-- `assignedTo`: me, wife, or both.
+- `assignedTo`: me, partner, or both.
 - `completedByUserId`
 - `coinValue`
 - `completedAt`

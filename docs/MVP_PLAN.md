@@ -15,9 +15,9 @@ The MVP should feel like a real app before it becomes a rich game.
 
 ## Iteration Style
 
-Build small user-testable slices. A slice should usually change one main behavior, one route, or one workflow. After each user-facing slice, run it locally and let wife test the realistic scenario before expanding scope.
+Build small user-testable slices. A slice should usually change one main behavior, one route, or one workflow. After each user-facing slice, run it locally and let the partner test the realistic scenario before expanding scope.
 
-Use `docs/UX_TESTING_GUIDE.md` for slice definition, wife-test prompts, and feature-specific UX notes.
+Use `docs/UX_TESTING_GUIDE.md` for slice definition, partner-test prompts, and feature-specific UX notes.
 
 Feature exposure should follow maturity:
 
@@ -51,7 +51,7 @@ Only `active` features belong in primary navigation. `prototype` and `beta` feat
 
 - Create simple tasks.
 - Create checklist tasks.
-- Assign to me, wife, or both.
+- Assign to me, partner, or both.
 - Set custom Piggy Coin reward per task.
 - Set optional coin reward per checklist item.
 - List todo, in-progress, and completed tasks.
@@ -67,7 +67,7 @@ Only `active` features belong in primary navigation. `prototype` and `beta` feat
 
 #### Settings
 
-- Pick current user: me or wife.
+- Pick current user: me or partner.
 - Switch language: Chinese or English.
 - Store choices locally.
 - Logout from family session later.
@@ -146,7 +146,7 @@ Status: completed.
 - [x] Extend `Task` for simple-task ownership, assignment, completion, and `coinValue`.
 - [x] Keep `CheckIn` for task completion details.
 - [x] Add `CoinEvent`.
-- [x] Seed/upsert two users: me and wife.
+- [x] Seed/upsert two users: me and partner.
 - [x] Add custom `coinValue` on simple tasks.
 - [x] Keep coin events immutable.
 - [x] Derive Piggy Fund and leaderboard from coin events.

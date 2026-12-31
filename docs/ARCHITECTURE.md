@@ -254,7 +254,7 @@ Status: implemented for simple tasks.
 
 1. User opens `/today`.
 2. App defaults to Simplified Chinese.
-3. User selects current identity: me or wife.
+3. User selects current identity: me or partner.
 4. User creates a simple task and sets a Piggy Coin reward.
 5. API validates input and persists the task.
 6. User completes the task with optional check-in fields.

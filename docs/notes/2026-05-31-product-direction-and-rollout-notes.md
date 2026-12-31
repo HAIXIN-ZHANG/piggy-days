@@ -110,12 +110,12 @@ This lets us build without forcing unfinished work into the daily experience.
 
 ## Small Slice Rule
 
-Every user-facing change should be small enough for wife testing.
+Every user-facing change should be small enough for partner testing.
 
 Default workflow:
 
 ```txt
-small slice -> run locally -> wife tests -> note friction -> adjust -> next slice
+small slice -> run locally -> the partner tests -> note friction -> adjust -> next slice
 ```
 
 Avoid bundling:
@@ -155,7 +155,7 @@ Each pre-work checkpoint should be structured enough to continue discussion:
 
 This keeps the project collaborative and avoids locking in unclear UX decisions too early.
 
-## Wife Testing Principle
+## Partner Testing Principle
 
 Each visible slice should answer a realistic question.
 
@@ -202,7 +202,7 @@ Purpose:
 Simple task creation should require only:
 
 - title
-- assignee: me, wife, both
+- assignee: me, partner, both
 - coin value
 
 Optional fields:
@@ -376,7 +376,7 @@ Out of scope:
 - Shopping.
 - Detailed farm changes.
 
-Wife test:
+Partner test:
 
 - Can she find Tasks?
 - Can she find Kitchen?

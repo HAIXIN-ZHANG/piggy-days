@@ -7,7 +7,7 @@ Piggy Days is a personal daily-use product, not a one-shot demo. Each change sho
 The default workflow is:
 
 ```txt
-small slice -> run locally -> wife tests -> note friction -> adjust -> next slice
+small slice -> run locally -> the partner tests -> note friction -> adjust -> next slice
 ```
 
 Do not batch too many product decisions into one large change.
@@ -49,7 +49,7 @@ Use this format:
 
 - Latest user requirement.
 - What changed compared with earlier assumptions.
-- Who the feature is for: me, wife, or both.
+- Who the feature is for: me, partner, or both.
 
 ### 3. What The Next Recommended Slice Is
 
@@ -80,7 +80,7 @@ Use this format:
 
 ### 7. How To Test Afterward
 
-- Wife-test script.
+- Partner-test script.
 - Pass signals.
 - Friction signals.
 
@@ -130,7 +130,7 @@ Entry rule:
 
 Exit rule:
 
-- Wife can find the page and understand what it will be for.
+- The partner can find the page and understand what it will be for.
 
 ### `prototype`
 
@@ -147,7 +147,7 @@ Entry rule:
 
 Exit rule:
 
-- Wife can complete the realistic scenario without explanation.
+- The partner can complete the realistic scenario without explanation.
 
 ### `beta`
 
@@ -205,7 +205,7 @@ Hidden routes are fine for `route-only` and early `prototype` work:
 
 Move a feature into primary navigation only when the answer is yes:
 
-> Would wife reasonably open this again tomorrow without being asked?
+> Would the partner reasonably open this again tomorrow without being asked?
 
 ## Slice Definition Template
 
@@ -216,11 +216,11 @@ Before implementing a slice, write down:
 - Route/screen: where does it happen?
 - Data: mock, local state, or persisted?
 - Not included: what are we explicitly not doing yet?
-- Test script: what should wife try?
+- Test script: what should the partner try?
 - Success signal: what would make us keep this direction?
 - Friction signal: what would make us revise?
 
-## Wife Testing Rule
+## Partner Testing Rule
 
 Every user-facing slice should be testable without explaining the whole system.
 
@@ -315,7 +315,7 @@ Details to watch:
 - Keep page titles smaller than hero text; this is a tool, not a landing page.
 - Do not let text overflow in Chinese or English.
 
-Wife test:
+Partner test:
 
 - Ask her to open the app and find the task page, kitchen page, and language setting without help.
 
@@ -334,7 +334,7 @@ Details to watch:
 - User-entered content is never auto-translated.
 - Empty states should suggest one next action, not explain the whole app.
 
-Wife test:
+Partner test:
 
 - Ask which words feel weird or too formal.
 
@@ -356,7 +356,7 @@ Details to watch:
 - Primary action should be "add task" or "complete next task".
 - Recent rewards should feel warm but not noisy.
 
-Wife test:
+Partner test:
 
 - Ask her what she thinks she should tap first.
 
@@ -374,11 +374,11 @@ Details to watch:
   - coins
 - Category, date, place, and note can be optional.
 - Provide default coin suggestions such as 1, 3, 5, 10.
-- Make assignment obvious: me, wife, both.
+- Make assignment obvious: me, partner, both.
 - Keep completed tasks visible but not in the way.
 - Status filters matter more than page-number pagination.
 
-Wife test:
+Partner test:
 
 - Ask her to create a real task in under 30 seconds.
 - Ask her to explain what the coin number means.
@@ -398,7 +398,7 @@ Details to watch:
 - Completion should show a small reward confirmation.
 - Avoid forcing every task into checklist mode.
 
-Wife test:
+Partner test:
 
 - Give her a small outing checklist and ask her to edit one item, complete one item, and find the reward.
 
@@ -417,7 +417,7 @@ Details to watch:
 - Keep numbers small enough to feel meaningful.
 - Avoid creating a stressful competition.
 
-Wife test:
+Partner test:
 
 - Ask her where the completed task reward went.
 - Ask her whether leaderboard feels fun or pressure-y.
@@ -442,7 +442,7 @@ Details to watch:
   - mark done
 - Let users delete irrelevant steps.
 
-Wife test:
+Partner test:
 
 - Ask her to enter "Find a park for a weekend walk" and see if the checklist feels useful or silly.
 
@@ -461,7 +461,7 @@ Details to watch:
 - Missing ingredients should become a shopping gap, not a full shopping system yet.
 - Avoid internet recipes and nutrition tracking in early versions.
 
-Wife test:
+Partner test:
 
 - Ask her to add two fridge items and pick a dinner plan.
 - Ask whether the recommendation feels realistic for your home.
@@ -486,7 +486,7 @@ Details to watch:
   - leaderboard
 - Memory cards should feel like a keepsake, not a report.
 
-Wife test:
+Partner test:
 
 - Ask if the summary feels like "our week" or like a generated report.
 
@@ -504,7 +504,7 @@ Details to watch:
 - Farm should feel cute but not childish.
 - Memory previews matter more than farm economy in early versions.
 
-Wife test:
+Partner test:
 
 - Ask whether the farm makes the completed task feel more satisfying.
 
@@ -522,7 +522,7 @@ Details to watch:
 - Real retailer data should wait.
 - Do not let shopping delay task/checklist/fund.
 
-Wife test:
+Partner test:
 
 - Later, ask if manual shopping is faster than your current habit.
 
@@ -545,5 +545,5 @@ Pause and review before continuing if:
 - Mobile layout works.
 - Text does not overflow.
 - Empty/loading/error states exist where relevant.
-- A short wife-test script is documented or included in the final summary.
+- A short partner-test script is documented or included in the final summary.
 - Relevant build/typecheck/test command passes.

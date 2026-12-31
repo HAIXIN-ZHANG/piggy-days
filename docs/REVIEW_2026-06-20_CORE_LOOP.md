@@ -20,7 +20,7 @@ Implemented now:
 - Local browser verification passed for:
 
 ```txt
-pick wife -> create simple task -> complete task -> write CoinEvent -> derive Fund -> derive leaderboard -> show Today
+pick partner -> create simple task -> complete task -> write CoinEvent -> derive Fund -> derive leaderboard -> show Today
 ```
 
 Still not implemented:
@@ -373,7 +373,7 @@ Implementation scope:
    - HouseholdUser
    - Task fields for type, createdByUserId, assignedTo, completedByUserId, coinValue
    - CoinEvent
-2. Seed two built-in users: me and wife.
+2. Seed two built-in users: me and partner.
 3. Implement real API endpoints for:
    - GET /api/people
    - GET /api/tasks
